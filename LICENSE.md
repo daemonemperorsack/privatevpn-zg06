@@ -1,4 +1,4 @@
-
+updated App for PrivateVPN - cross-platform-support and 24/7-support offers the most advanced PrivateVPN app, with cross-platform-support and 24/7-support. Ideal for users who
 
 
 
